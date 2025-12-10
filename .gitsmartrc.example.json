@@ -1,0 +1,16 @@
+{
+  "accounts": {
+    "github.com": {
+      "name": "Tsong Lew",
+      "email": "tsonglew@gmail.com"
+    },
+    "gitee.com": {
+      "name": "TsongLew@Gitee",
+      "email": "tsonglew.gitee@gmail.com"
+    }
+  },
+  "defaultAccount": {
+    "name": "Tsong Lew",
+    "email": "tsonglew@gmail.com"
+  }
+}
